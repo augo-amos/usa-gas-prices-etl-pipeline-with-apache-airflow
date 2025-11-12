@@ -1,13 +1,3 @@
-**USA Gas Prices ETL Pipeline with Apache Airflow**
-
-### **Description**
-An automated ETL (Extract, Transform, Load) pipeline built with Apache Airflow that fetches real-time gas prices for Washington state, processes the data, and loads it into a PostgreSQL database. The entire system is containerized using Docker for easy deployment and scalability.
-
----
-
-### **README.md**
-
-```markdown
 # USA Gas Prices ETL Pipeline with Apache Airflow
 
 This project implements an automated ETL (Extract, Transform, Load) pipeline using Apache Airflow. It periodically fetches gas price data for Washington state from a public API, cleans and transforms it, and stores it in a PostgreSQL database.
