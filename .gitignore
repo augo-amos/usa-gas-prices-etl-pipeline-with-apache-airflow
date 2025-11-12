@@ -1,0 +1,26 @@
+# Environment files (don't commit actual credentials)
+.env
+
+# Airflow
+airflow.cfg
+airflow.db
+unittests.cfg
+
+# Logs
+logs/
+*.log
+
+# Docker
+.dockerignore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
